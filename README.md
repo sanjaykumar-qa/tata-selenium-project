@@ -22,3 +22,20 @@ Covers login, product selection, cart and checkout workflows.
 
 ## 👤 Author
 Sanjaykumar R - QA Tester
+
+## 📸 Screenshots
+
+### Project Structure
+![Project Structure](project-structure.png)
+
+### Feature File (Cucumber BDD)
+![Feature File](feature-file.png)
+
+### Selenium Running
+![Selenium Running](selenium-running.png)
+
+### TestNG Report
+![TestNG Report](testng-report.png)
+
+### Eclipse Console
+![Eclipse Console](Eclipse%20-%20Console.png)
